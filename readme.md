@@ -45,6 +45,6 @@
 
 #### ⭐ Recent Stars
 
-- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone) (6 days ago)
+- [we-promise/sure](https://github.com/we-promise/sure) - The personal finance app for everyone (by everyone) (1 week ago)
 - [jmtecera/excaliapp](https://github.com/jmtecera/excaliapp) - Shared rooms for Excalidraw boards: short room codes, live presence, optional PIN access and a synced Pomodoro timer. SolidJS &#43; Supabase &#43; Vercel. (2 months ago)
 - [kahun/awesome-sysadmin](https://github.com/kahun/awesome-sysadmin) - A curated list of amazingly awesome open source sysadmin resources inspired by Awesome PHP. (2 months ago)
